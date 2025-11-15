@@ -1,0 +1,21 @@
+Transaction_ID,Product_Category,Quantity_Sold,Sale_Price,City
+1001,Electronics,5,150,Mumbai
+1002,Apparel,12,25.5,Delhi
+1003,Home Goods,3,500,Mumbai
+1004,Electronics,8,120,Bangalore
+1005,Apparel,20,15,Delhi
+1006,Electronics,2,300,Mumbai
+1007,Home Goods,7,80,Kolkata
+1008,Apparel,15,30,Bangalore
+1009,Electronics,10,150,Kolkata
+1010,Home Goods,1,1200,Delhi
+1011,Apparel,5,45,Mumbai
+1012,Electronics,6,200,Bangalore
+1013,Home Goods,4,150,Mumbai
+1014,Apparel,9,22,Kolkata
+1015,Electronics,1,800,Delhi
+1016,Home Goods,10,60,Bangalore
+1017,Apparel,18,18,Mumbai
+1018,Electronics,3,450,Kolkata
+1019,Home Goods,2,750,Delhi
+1020,Electronics,4,250,Bangalore
